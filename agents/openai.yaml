@@ -1,0 +1,4 @@
+interface:
+  display_name: "TuraIDC 插件开发"
+  short_description: "适用于 TuraIDC 插件的开发、审查、测试与发行规范"
+  default_prompt: "使用 $turaidc-plugin-dev 规范开发或检查 TuraIDC 插件。"
